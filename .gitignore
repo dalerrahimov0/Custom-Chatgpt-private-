@@ -1,0 +1,8 @@
+# env & secrets
+.env
+*.env
+.env.*
+
+# editor/OS
+.DS_Store
+Thumbs.db
